@@ -473,6 +473,7 @@ function applyPhotoResult(result, uncertain, count) {
     if (!isEditMode) toggleEditMode();   // 問題入力モードに入る（盤面は初期化される）
 
     board = result;
+    updateNumberButtonsUI(); // 数字ボタンのグレー表示を更新
     selectedRow = -1;
     selectedCol = -1;
     ocrUncertain = uncertain;

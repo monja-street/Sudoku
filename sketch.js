@@ -622,6 +622,7 @@ function toggleEditMode() {
         finishEditMode();
     }
     updateEditButtonUI();
+    updateNumberButtonsUI(); // 数字ボタンのグレー表示を更新
 }
 
 function cancelEditMode() {
